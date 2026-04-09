@@ -1,0 +1,254 @@
+[
+  {
+    "tag": "Tank1.Level",
+    "description": "1 号储罐液位",
+    "type": "AI",
+    "unit": "%",
+    "for3d": true,
+    "forNN": false,
+    "marker": "Marker_Tank1"
+  },
+  {
+    "tag": "Tank1.Pressure",
+    "description": "1 号储罐压力",
+    "type": "AI",
+    "unit": "Mpa",
+    "for3d": true,
+    "forNN": true,
+    "marker": "Marker_Tank1"
+  },
+  {
+    "tag": "Tank2.Level",
+    "description": "2 号储罐液位",
+    "type": "AI",
+    "unit": "%",
+    "for3d": true,
+    "forNN": false,
+    "marker": "Marker_Tank2"
+  },
+  {
+    "tag": "Tank2.Pressure",
+    "description": "2 号储罐压力",
+    "type": "AI",
+    "unit": "MPa",
+    "for3d": true,
+    "forNN": true,
+    "marker": "Marker_Tank2"
+  },
+  {
+    "tag": "RegMeter.InletPressure",
+    "description": "调压计量进口压力",
+    "type": "AI",
+    "unit": "MPa",
+    "for3d": true,
+    "forNN": true,
+    "marker": "Marker_RegMeter_In"
+  },
+  {
+    "tag": "RegMeter.BOGInletPressure",
+    "description": "调压计量 BOG 进口压力",
+    "type": "AI",
+    "unit": "MPa",
+    "for3d": true,
+    "forNN": true,
+    "marker": "Marker_RegMeter_BOGIn"
+  },
+  {
+    "tag": "BOG.InletPressure",
+    "description": "BOG 进口压力",
+    "type": "AI",
+    "unit": "Mpa",
+    "for3d": true,
+    "forNN": true,
+    "marker": "Marker_BOG_In"
+  },
+  {
+    "tag": "BOG.OutletTemp",
+    "description": "BOG 出口温度",
+    "type": "AI",
+    "unit": "℃",
+    "for3d": false,
+    "forNN": true,
+    "marker": ""
+  },
+  {
+    "tag": "Unload.OutletPressure",
+    "description": "卸车出口压力",
+    "type": "AI",
+    "unit": "Mpa",
+    "for3d": true,
+    "forNN": false,
+    "marker": "Marker_Unload_Out"
+  },
+  {
+    "tag": "InstAir.SouthPressure",
+    "description": "南仪表风压力",
+    "type": "AI",
+    "unit": "Mpa",
+    "for3d": false,
+    "forNN": false,
+    "marker": ""
+  },
+  {
+    "tag": "AmbientVaporizer.InletPressure",
+    "description": "空温入口压力",
+    "type": "AI",
+    "unit": "MPa",
+    "for3d": false,
+    "forNN": true,
+    "marker": ""
+  },
+  {
+    "tag": "AmbientVaporizer.OutletTemp1",
+    "description": "空温 1 出口温度",
+    "type": "AI",
+    "unit": "℃",
+    "for3d": false,
+    "forNN": false,
+    "marker": ""
+  },
+  {
+    "tag": "AmbientVaporizer.OutletTemp2",
+    "description": "空温 2 出口温度",
+    "type": "AI",
+    "unit": "℃",
+    "for3d": false,
+    "forNN": false,
+    "marker": ""
+  },
+  {
+    "tag": "InstAir.NorthPressure",
+    "description": "北仪表风压力",
+    "type": "AI",
+    "unit": "MPa",
+    "for3d": false,
+    "forNN": false,
+    "marker": ""
+  },
+  {
+    "tag": "Reg1.InletTemp",
+    "description": "调压 1 入口温度",
+    "type": "AI",
+    "unit": "℃",
+    "for3d": false,
+    "forNN": true,
+    "marker": ""
+  },
+  {
+    "tag": "Reg2.InletTemp",
+    "description": "调压 2 入口温度",
+    "type": "AI",
+    "unit": "℃",
+    "for3d": false,
+    "forNN": true,
+    "marker": ""
+  },
+  {
+    "tag": "Reg.OutletPressure",
+    "description": "调压出口压力",
+    "type": "AI",
+    "unit": "MPa",
+    "for3d": true,
+    "forNN": true,
+    "marker": "Marker_Reg_Out"
+  },
+  {
+    "tag": "Odorant.Level",
+    "description": "加臭液位",
+    "type": "AI",
+    "unit": "%",
+    "for3d": true,
+    "forNN": false,
+    "marker": "Marker_Odorant"
+  },
+  {
+    "tag": "Flow.Instant",
+    "description": "瞬时流量",
+    "type": "AI",
+    "unit": "m³/h",
+    "for3d": false,
+    "forNN": true,
+    "marker": ""
+  },
+  {
+    "tag": "Flow.Total",
+    "description": "累计流量",
+    "type": "AI",
+    "unit": "m³/h",
+    "for3d": false,
+    "forNN": false,
+    "marker": ""
+  },
+  {
+    "tag": "Reg.OutletPressure.AlarmState",
+    "description": "调压出口压力报警状态",
+    "type": "DI",
+    "unit": "",
+    "for3d": true,
+    "forNN": false,
+    "marker": "Marker_Reg_Out"
+  },
+  {
+    "tag": "RegMeter.InletPressure.AlarmState",
+    "description": "调压计量进口压力报警状态",
+    "type": "DI",
+    "unit": "",
+    "for3d": true,
+    "forNN": false,
+    "marker": "Marker_RegMeter_In"
+  },
+  {
+    "tag": "BOG.InletPressure.AlarmState",
+    "description": "BOG 进口压力报警状态",
+    "type": "DI",
+    "unit": "",
+    "for3d": true,
+    "forNN": false,
+    "marker": "Marker_BOG_In"
+  },
+  {
+    "tag": "Tank1.Press.AlarmState",
+    "description": "储罐 1 压力报警状态",
+    "type": "DI",
+    "unit": "",
+    "for3d": true,
+    "forNN": false,
+    "marker": "Marker_Tank1"
+  },
+  {
+    "tag": "Tank2.Press.AlarmState",
+    "description": "储罐 2 压力报警状态",
+    "type": "DI",
+    "unit": "",
+    "for3d": true,
+    "forNN": false,
+    "marker": "Marker_Tank2"
+  },
+  {
+    "tag": "AlarmCount.High",
+    "description": "高危报警状态数量",
+    "type": "DI",
+    "unit": "",
+    "for3d": true,
+    "forNN": false,
+    "marker": ""
+  },
+  {
+    "tag": "AlarmCount.Medium",
+    "description": "中危报警状态数量",
+    "type": "DI",
+    "unit": "",
+    "for3d": true,
+    "forNN": false,
+    "marker": ""
+  },
+  {
+    "tag": "AlarmCount.Low",
+    "description": "提醒报警状态数量",
+    "type": "DI",
+    "unit": "",
+    "for3d": true,
+    "forNN": false,
+    "marker": ""
+  }
+]

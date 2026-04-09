@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>天然气门站监控系统</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./libs/three.js/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="app">
+    <!-- 顶部栏 -->
+    <header class="header">
+      <div class="header-left">
+        <h1>天然气门站监控系统</h1>
+        <span class="status-badge">运行中</span>
+      </div>
+      <div class="header-right">
+        <div class="time-display">
+          <div id="clock">--:--:--</div>
+          <div id="date">--</div>
+        </div>
+        <div class="alarm-summary">
+          <span class="alarm-count" id="alarmTotal">0</span>
+          <span class="alarm-label">报警</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- 主内容区 -->
+    <main class="main-content">
+      <!-- 左侧：关键指标 -->
+      <section class="section metrics-section">
+        <h2 class="section-title">关键指标</h2>
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <div class="metric-label">瞬时流量</div>
+            <div class="metric-value" data-metric="Flow.Instant">3680</div>
+            <div class="metric-unit">Nm³/h</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label">调压计量进口压力</div>
+            <div class="metric-value" data-metric="RegMeter.InletPressure">4.2</div>
+            <div class="metric-unit">MPa</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label">调压出口压力</div>
+            <div class="metric-value" data-metric="Reg.OutletPressure">1.6</div>
+            <div class="metric-unit">MPa</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label">BOG 进口压力</div>
+            <div class="metric-value" data-metric="BOG.InletPressure">22.5</div>
+            <div class="metric-unit">MPa</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label">1号储罐压力</div>
+            <div class="metric-value" data-metric="Tank1.Pressure">15.2</div>
+            <div class="metric-unit">MPa</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label">1号储罐液位</div>
+            <div class="metric-value" data-metric="Tank1.Level">62</div>
+            <div class="metric-unit">%</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label">2号储罐压力</div>
+            <div class="metric-value" data-metric="Tank2.Pressure">68</div>
+            <div class="metric-unit">MPa</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label">2号储罐液位</div>
+            <div class="metric-value" data-metric="Tank2.Level">120</div>
+            <div class="metric-unit">%</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 中间：3D 模型 -->
+      <section class="section model-section">
+        <h2 class="section-title">实时模型</h2>
+        <div id="modelStage" class="model-container">
+          <canvas id="modelCanvas"></canvas>
+          <div class="model-status">模型加载中...</div>
+        </div>
+      </section>
+
+      <!-- 右侧：报警信息 -->
+      <section class="section alarm-section">
+        <h2 class="section-title">报警信息</h2>
+        <div class="alarm-stats">
+          <div class="alarm-stat danger">
+            <span class="stat-value">0</span>
+            <span class="stat-label">高危</span>
+          </div>
+          <div class="alarm-stat warn">
+            <span class="stat-value">0</span>
+            <span class="stat-label">警告</span>
+          </div>
+          <div class="alarm-stat info">
+            <span class="stat-value">0</span>
+            <span class="stat-label">提示</span>
+          </div>
+        </div>
+        <ul class="alarm-list" id="alertList">
+          <li class="alarm-item empty">当前无报警</li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- 趋势图弹窗 -->
+    <div id="trendModal" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 id="trendTitle">趋势图</h3>
+          <button class="modal-close" onclick="closeTrendModal()">&times;</button>
+        </div>
+        <canvas id="trendChart"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

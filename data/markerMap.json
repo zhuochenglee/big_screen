@@ -1,0 +1,17 @@
+{
+  "Tank1.Level": "Marker_Tank1",
+  "Tank1.Pressure": "Marker_Tank1",
+  "Tank2.Level": "Marker_Tank2",
+  "Tank2.Pressure": "Marker_Tank2",
+  "RegMeter.InletPressure": "Marker_RegMeter_In",
+  "RegMeter.BOGInletPressure": "Marker_RegMeter_BOGIn",
+  "BOG.InletPressure": "Marker_BOG_In",
+  "Unload.OutletPressure": "Marker_Unload_Out",
+  "Reg.OutletPressure": "Marker_Reg_Out",
+  "Odorant.Level": "Marker_Odorant",
+  "Reg.OutletPressure.AlarmState": "Marker_Reg_Out",
+  "RegMeter.InletPressure.AlarmState": "Marker_RegMeter_In",
+  "BOG.InletPressure.AlarmState": "Marker_BOG_In",
+  "Tank1.Press.AlarmState": "Marker_Tank1",
+  "Tank2.Press.AlarmState": "Marker_Tank2"
+}
